@@ -5,7 +5,7 @@ official code repo of DailyBrick
 [![Project](https://img.shields.io/badge/Project-Website-blue?logo=googlechrome)](https://spatialagentlab.github.io/DailyBrick.github.io/)
 
 ## Including...
-- 🚀 Agentic generation pipeline
+- 🚀 Agentic model design and generation pipeline
   - 🧠 Multi-stage agent workflow
   - 🧱 Brick-level model generation
   - ✅ Automatic validation and refinement
@@ -13,3 +13,7 @@ official code repo of DailyBrick
   - 🦾 Robot motion planning
   - 📦 Brick picking and placement
   - 🎮 Simulator execution
+- Dataset on brick models
+  - A pack of bricks set on a table
+  - An instruction on how to assemble
+  - A full track for a Panda arm to assemble
