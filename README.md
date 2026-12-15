@@ -13,7 +13,7 @@ official code repo of DailyBrick
   - 🦾 Robot motion planning
   - 📦 Brick picking and placement
   - 🎮 Simulator execution
-- Dataset on brick models
+- Dataset on brick models. For one LEGO model you will get:
   - A pack of bricks set on a table
   - An instruction on how to assemble
   - A full track for a Panda arm to assemble
