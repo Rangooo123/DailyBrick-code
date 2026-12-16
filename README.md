@@ -10,8 +10,11 @@ official code repo of DailyBrick
   - 🧱 Brick-level model generation
   - ✅ Automatic validation and refinement
 - 🤖 Robotics assembly script in the simulator
-  - 🦾 Robot motion planning
+  - Importing LEGO model and table scenes in Blender
+  - 🦾 Panda robot arm loading, motion calculation and agentic planning
   - 📦 Brick picking and placement
+  - Claw searching, holding point adjustment, wrist turning & pointing and others
+  - High-quality rendering settings (better than the demo)
   - 🎮 Simulator execution
 - Dataset on brick models (MuJoCo/Issac Sim/Blender). For one LEGO model you will get:
   - A pack of bricks set on a table
