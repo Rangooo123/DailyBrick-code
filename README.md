@@ -2,7 +2,7 @@
 official code repo of DailyBrick
 
 [![arXiv](https://img.shields.io/badge/arXiv-Paper-b31b1b?logo=arxiv)](https://arxiv.org/abs/2611.22132)
-[![Project](https://img.shields.io/badge/Project-Website-blue?logo=googlechrome)](https://spatialagentlab.github.io/DailyBrick.github.io/)
+[![Project](https://img.shields.io/badge/Project-Website-blue?logo=googlechrome)](https://rangooo123.github.io/DailyBrick/)
 
 ## Including...
 - 🚀 Agentic model design and generation pipeline
