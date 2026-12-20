@@ -27,3 +27,7 @@ For each LEGO model, you will get
 - 📦 A pack of bricks set on a table
 - 📖 Assembly instructions
 - 🛤️ A full trajectory for a Panda arm to assemble the model
+
+**Real RUA w/ hhc**
+- Fr3 arm assembly
+- Cobot Magic dual-arm assembly
