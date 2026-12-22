@@ -26,7 +26,7 @@ linking the vibe coding lines with executable robot assembly steps
 
 For each LEGO model, you will get
 
-- 📦 A pack of bricks set on a table
+- 📦 A pack of bricks set from standard LEGO brick library
 - 📖 Assembly instructions
 - 🛤️ A full trajectory for a Panda arm to assemble the model
 
